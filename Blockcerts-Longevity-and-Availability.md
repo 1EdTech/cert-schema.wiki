@@ -5,7 +5,7 @@ The blockcerts approach allows recipients to own and distribute their own creden
 A Blockchain Certificate contains its own proof. Because the blockchain is a persistent, immutable store, one can always prove the certificate contents are not tampered with, but establishing authenticity and non-revocation relies on issuer-hosted information.
 
 This includes:
-- Issuer identity; public keys (missing breaks verification)
+- Issuer identification: hosting of public keys (missing breaks verification)
 - Recipient revocation (missing breaks verification)
 - Certificates themselves (inconvenience or data loss if recipient doesn’t have backup)
     - Recipients have their own copy, but it’s easier for recipients to provide a URL for others
