@@ -1,6 +1,6 @@
-The blockcerts approach allows recipients to own and distribute their own credentials. It allows anyone to independently verify the certificate contents, without relying on a trusted party. There are a couple of problems affecting longevity of this statement, which we have plans to address.
-
 # Context
+
+The blockcerts approach allows recipients to own and distribute their own credentials. It allows anyone to independently verify the certificate contents, without relying on a trusted party. There are a couple of near-term problems affecting longevity, which we have plans to address.
 
 A Blockchain Certificate contains its own proof. Because the blockchain is a persistent, immutable store, one can always prove the certificate contents are not tampered with, but establishing authenticity and non-revocation relies on issuer-hosted information.
 
@@ -10,11 +10,11 @@ This includes:
 - Certificates themselves (inconvenience or data loss if recipient doesn’t have backup)
     - Recipients have their own copy, but it’s easier for recipients to provide a URL for others
 
-[Full details here](http://www.blockcerts.org/guide/issuer-hosting.html)
+[Full details of issuer hosting requirements are here](http://www.blockcerts.org/guide/issuer-hosting.html)
 
 The dependency on issuer hosting is problematic because it can interfere with the availability or longevity of a recipient’s credentials. Problems can range from temporary (such web site issues) to permanent (such as the issuer going out of business).
 
-## Longevity/Availability
+# Longevity/Availability
 The reliance of URIs is a choice of expedience that we will ultimately remove, which help address the problems of longevity and availability. 
 
 First it’s helpful to understand context around the revocation changes in V2, as it covers future-proofing the Blockcerts standard in other dimensions, e.g. across Blockchains.
