@@ -17,17 +17,7 @@ The dependency on issuer hosting is problematic because it can interfere with th
 # Longevity/Availability
 The reliance of URIs is a choice of expedience that we will ultimately remove, which help address the problems of longevity and availability. 
 
-First it’s helpful to understand context around the revocation changes in V2, as it covers future-proofing the Blockcerts standard in other dimensions, e.g. across Blockchains.
-
-## Revocation
-
-Before V2, revocation was implicitly (not specified in the schema) defined as spending certain outputs. Note that even before V2, revocation had a dependency on issuer-hosted data, as the issuer revocation key which was used to spend the output had to be checked with the issuer.
-
-As of V2, the revocation technique will be explicitly stated in the certificate itself.  The default implementation (of spending the outputs) will be replaced with the OBI standard of an issuer-hosted URI with revoked certificates.
-
-There were many practical reasons for the change of the default implementation, but making the revocation technique explicit is done to future-proof the standard. This will allow the standard to expand to add new revocation techniques. This facilities cross-blockchain implementations, allowing, for example, implementation of revocation as a smart contract in Ethereum. 
-
-But note that, even with a smart contract implementating revocation, we still have no permanence guarantees.
+**Quick note on Revocation** The proposed V2 revocation technique of an issuer-hosted revocation list URI continues reliance on issuer-hosted data. But even before V2, revocation had a dependency on issuer-hosted data, as the issuer revocation key which was used to spend the output had to be checked with the issuer.
 
 ## Options for Permanence
 
