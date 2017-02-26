@@ -16,7 +16,7 @@ The core Blockcerts components are related signing and verification of Blockchai
 
 # In general, formalize schema/standard elements that were implied, and allow them to vary
 
-**Important** : What I see as the biggest weakness of the previous schema/standard versions is that too many of the critical aspects were implied (such as verification steps), which makes it harder to adapt the standard across different blockchains, domains. In general, formalizing AND generalizing allows us to future-proof the standard.
+**Important** : the biggest weakness of the previous schema/standard versions was that too many of the critical aspects were implied (such as verification steps), which makes it harder to adapt the standard across different blockchains, domains. In general, formalizing AND generalizing allows us to future-proof the standard.
 
 Most significantly, this affects the Blockcerts schema and standards for:
 
@@ -40,13 +40,17 @@ We are also updating the standard to ensure at issuing, view, and verifying time
 
 ## Revocation
 
-Revocation should be explicit and allowed to vary, to support (at least) differing choices of:
+### Make revocation technique explicit
 
-- domains
-- blockchains
-- revocation techniques: revocationList URI, smart contract, IPNS
+The help future-proof the standard, revocation should be explicit and allowed to vary. Possible implementations include a revocationList URI, smart contract, IPFS/IPNS. This facilities cross-blockchain implementations, allowing, for example, implementation of revocation as a smart contract in Ethereum. 
 
 This will not provide a reference implementation of alternate revocation techniques (smart contract, IPNS).
+
+### Change the default implementation
+
+Before V2, revocation was implicitly (not specified in the schema) defined as spending certain outputs. As of V2, the revocation technique will be replaced with the OBI standard of an issuer-hosted URI with revoked certificates.
+
+There were many practical reasons for the change of the default implementation, described in the links below.
 
 This has additional benefits:
 
@@ -54,7 +58,6 @@ This has additional benefits:
 - Addresses UTXO bloat concerns
 - Frees up recipient address to be any cryptographic public key
 - More easily portable to other blockchains
-
 
 
 See details in the following Github issues:
