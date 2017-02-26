@@ -1,4 +1,4 @@
-The cornerstone of the Blockcerts project is a **recipient-centric** approach to credentialing, consistent with the principles of [self-sovereign identity](https://github.com/ChristopherA/self-sovereign-identity/blob/master/ThePathToSelf-SovereignIdentity.md). Let's begin by fully describing what it means for a recipient-centric credentialing system to be useful to all parties.
+The cornerstone of the Blockcerts project is a **recipient-centric** approach to credentialing, consistent with the principles of [self-sovereign identity](https://github.com/ChristopherA/self-sovereign-identity/blob/master/ThePathToSelf-SovereignIdentity.md). This picks apart what it means for a recipient-centric credentialing system to be useful to all parties.
 
 # Ideal Characteristics for Recipient
 
@@ -8,7 +8,7 @@ For a validly-issued credential to be useful to a recipient, the following chara
 - **Ownership:** The recipient may prove ownership of the credential
 - **Control:** The recipient has control over how they curate credentials they own. They may choose to associate credentials with an established profile they own, or not.
 - **Verifiability:** The credential must be verifiable by 3rd parties
-  - We will go further and say the credential must be verifiable within a trustless environment. This will be clarified later
+  - We will go further and say the credential must be verifiable within a trustless environment\
 - **Permanence:** The credential must be a permanent record (see limitations at the end)
 
 # Ideal Characteristics for Issuer
