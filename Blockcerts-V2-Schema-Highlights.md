@@ -1,4 +1,4 @@
-## OBI v2 alignment
+## OBI V2 Alignment
 
 When the blockcerts standard was originally developed, OBI v1.1 was the current Open Badges standard. A key blockcerts requirement was embedding much of the certificate content in the certificate (as opposed to URLs), so that the cryptographic hash of the content could be verified.
 
