@@ -4,7 +4,7 @@ When the blockcerts standard was originally developed, OBI v1.1 was the current 
 
 We developed the blockcerts v1.1 and v1.2 standards with guidance from the Open Badges team, who simultaneously were developing the OBI v2 standard. OBI v2 was developed with use cases like blockcerts in mind, and includes standards that would benefit the blockcerts schema.
 
-[See details in the Github Issue](https://github.com/blockchain-certificates/cert-schema/issues/23).
+[See details in #28.
 
 # Distinguish core Blockcerts concepts and schemas for use across domains
 
