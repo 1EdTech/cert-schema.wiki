@@ -6,7 +6,7 @@ Blockcerts v1.1 and v1.2 standards were created with guidance from the Open Badg
 
 See details in [Github Issue #28](https://github.com/blockchain-certificates/cert-schema/issues/28).
 
-### In general, formalize schema/standard elements that were implied, and allow them to vary
+###Formalize schema elements and allow them to vary
 
 **Important** : the biggest weakness of the previous schema/standard versions was that too many of the critical aspects were implied (such as verification steps), which makes it harder to adapt the standard across different blockchains, domains. In general, formalizing AND generalizing allows us to future-proof the standard.
 
