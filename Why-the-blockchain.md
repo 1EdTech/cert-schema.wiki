@@ -1,6 +1,6 @@
 ## Context
 
-The use of blockchain in the Blockcerts approach isn't obvious to many people, who wonder why this can't be done with PKI. It _can_ be done with PKI, but this describes why we chose this approach.
+The use of blockchain in the Blockcerts approach isn't obvious to many people, who wonder why this can't be done with PKI. It _can_ be done with PKI, but this describes the advantages Blockchain offers.
 
 ## Integrity and Authenticity
 
@@ -8,7 +8,7 @@ In Blockcerts, the issuer uses their digital signature to provide a credential t
 
 This is used to establish **integrity** of the credential; i.e. that it hasn't been tampered with. Additionally, the recipient-owned public key embedded in the credentials allows the recipient to prove ownership.
 
-To establish **authenticity**, we need to establish that the issuer owned the issuing key _at the time the credential was issued_. This is why we need a reliable timestamp source, expanded on below.
+To establish **authenticity**, one must establish that the issuer owned the issuing key _at the time the credential was issued_. This is why a reliable timestamp is needed, expanded on below.
 
 ## The importance of a reliable timestamp in a credentialing system
 
